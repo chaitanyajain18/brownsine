@@ -1,0 +1,137 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: #f9f3e7;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.app {
+    width: 100%;
+    max-width: 550px;
+    background: #fffaf0;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+    padding: 20px;
+    border: 2px solid #d1c7b7;
+    background-image: repeating-linear-gradient(
+        to bottom,
+        #fffaf0 0px,
+        #fffaf0 24px,
+        rgba(0,0,0,0.05) 25px
+    );
+}
+
+header {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+h1 {
+    color: #5b4636;
+    font-family: 'Georgia', serif;
+}
+
+.input-group {
+    display: flex;
+    gap: 10px;
+    margin-top: 12px;
+}
+
+input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #bfae99;
+    outline: none;
+    font-size: 16px;
+}
+
+button {
+    padding: 10px 14px;
+    background: #ffb347;
+    border: none;
+    color: white;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background: #ff9800;
+}
+
+/* Task list styled like sticky notes */
+ul {
+    list-style: none;
+    margin-top: 20px;
+}
+
+li {
+    background: #fff7d1;
+    margin-bottom: 10px;
+    padding: 12px;
+    border-radius: 6px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #4e3b28;
+    box-shadow: 3px 3px 10px rgba(0,0,0,0.1);
+    transform-origin: left;
+    animation: slideIn 0.4s ease;
+}
+
+li.completed {
+    background: #c7f9cc;
+    text-decoration: line-through;
+    animation: flipTask 0.5s ease;
+}
+
+.delete-btn {
+    background: crimson;
+    color: white;
+    border: none;
+    padding: 6px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.delete-btn:hover {
+    background: darkred;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    font-size: 14px;
+    margin-top: 20px;
+    color: #7a6a55;
+}
+
+/* Animations */
+@keyframes slideIn {
+    from { transform: translateX(-100%); opacity: 0; }
+    to { transform: translateX(0); opacity: 1; }
+}
+
+@keyframes flipTask {
+    from { transform: rotateY(0deg); }
+    to { transform: rotateY(360deg); }
+}
+
+.fadeOut {
+    animation: fadeOut 0.4s forwards;
+}
+
+@keyframes fadeOut {
+    to { opacity: 0; transform: translateX(100%); }
+}
