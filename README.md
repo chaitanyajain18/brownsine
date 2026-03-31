@@ -4,7 +4,7 @@ A clean, animated, notebook-themed to-do list web app built with HTML, CSS, and 
 Tasks are stored in local storage so they remain after refreshing.
 
 # Features
-- Add, complete, and delete tasks
-- Notebook-inspired UI
-- Smooth animations
-- Persistent data with Local Storage
+- Add, complete, and delete tasks.
+- Notebook-inspired UI.
+- Smooth animations.
+- Persistent data with Local Storage.
